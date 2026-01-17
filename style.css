@@ -1,0 +1,888 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container{
+    width: 100%;
+    height: auto;
+    /* background-color: aqua; */
+}
+
+nav{
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    line-height: 50px;
+}
+
+.email{
+    margin-left: 20px;
+}
+
+.email i{
+    color: red;
+}
+
+.location i{
+    color: red;
+}
+
+.location{
+    margin-left: 20px;
+}
+
+.social{
+    margin-left: 800px;
+    margin-top: 2px;
+    align-items: flex-end;
+}
+
+.social i{
+    background: rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 50%;
+    /* box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); */
+    /* margin-right: 10px; */
+    /* background-size: 100% 100%; */
+}
+
+header{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    line-height: 80px;
+    position: sticky;
+    top: 2px;
+}
+
+header .logo{
+    margin-left: 20px;
+}
+
+.nav{
+    width: 100%;
+    margin-left: 400px;
+}
+
+.nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    align-items: right;
+}
+
+#visit {
+    background: linear-gradient(to right, #ff6600, #000);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    position: relative;
+    width: 200px;
+    height: 30px;
+}
+
+#visit::before {
+    content: "\f073";
+    font-family: FontAwesome;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 20px;
+}
+
+/* #visit p{
+    color: white;
+    font-size: 20px;
+    margin-top: 5px;
+    margin-left: 5px;
+    height: 50%;
+    background: none;
+    position: absolute;
+    width: 90%;
+    
+} */
+
+
+.slideshow{
+    width: 100%;
+    height: 500px;
+    background-color: red;
+    animation-name: Slideshow;
+    animation-duration: 5s;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+    /* animation-fill-mode: forwards; */
+    animation-play-state: running;
+}
+
+@keyframes Slideshow {
+    0% {background-image: url("https://images.homify.com/image/upload/a_0,c_fill,f_auto,h_900,q_auto,w_1920/v1497955555/p/photo/image/2074171/2.jpg"); background-repeat: no-repeat; background-size: 100% 100%; background-position: center;}
+
+    25% {background-image: url("https://my-greek-holidays.com/wp-content/uploads/2022/07/Orfeas-Villa-Rent-Halkidiki-My-Greek-Holidays_001.jpeg"); background-repeat: no-repeat; background-size: 100% 100%; background-position: center;}
+
+    50% {background-image: url("https://www.travelwiseuk.com/wp-content/uploads/2021/10/Pentgouse-infinity-pool-1200-x-500-px.png"); background-repeat: no-repeat; background-size: 100% 100%; background-position: center;}
+
+    75% {background-image: url("https://images.squarespace-cdn.com/content/v1/5aa12976b40b9da689cdc3db/1580921068151-A2QW2V5SLVF4E84NLNF6/Belmond_Villa_San_Michele_1017989_letterbox.jpg"); background-repeat: no-repeat; background-size: 100% 100%; background-position: center;}
+
+    100% {background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/UPDOWN_COURT_HELICOPTER_PICTURE_002.jpg/1200px-UPDOWN_COURT_HELICOPTER_PICTURE_002.jpg"); background-repeat: no-repeat; background-size: 100% 100%; background-position: center;}
+}
+
+.slider{
+    width: 100%;
+    height: 500px;
+}
+
+.promo1{
+    width: 100%;
+    height: 500px;
+    /* background-color: aqua; */
+    display: flex;
+}
+
+.promo1 .img{
+    width: 15%;
+    height: 300px;
+    background-color: chocolate;
+    margin-left: 200px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+/* .img i{
+    width: 50px;
+    margin-right: 10px;
+    height: 50px;
+    background-color: chocolate;
+    border-radius: 50px;
+} */
+
+.text{
+    width: 25%;
+    height: 370px;
+    background-color: white;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 10px;
+}
+
+.text h6{
+    color: lightgray;
+    text-transform: uppercase;
+    margin-left: 10px;
+}
+
+h1{
+    font-size: 45px;
+    margin-left: 10px;
+}
+
+.ad{
+    width: 80%;
+    font-size: 12px;
+    margin-top: 8px;
+    margin-left: 30px;
+    height: 170px;
+    background-color: aqua;
+}
+
+.ad h6{
+    color: red;
+    background-color: aqua;
+    margin-left: 5px;
+    line-height: 30px;
+}
+
+.ad p{
+    margin-left: 5px;
+    background-color: aqua;
+}
+
+.ad b{
+    background-color: aqua;
+}
+
+.ad a{
+    text-decoration: none;
+    background-color: aqua;
+}
+
+.ad h5{
+    margin-left: 5px;
+    margin-top: 20px;
+    background-color: aqua;
+}
+
+.info{
+    width: 15%;
+    height: 300px;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px;
+    margin-top: 100px;
+    margin-left: 100px;
+    align-content: space-between;
+    border-radius: 10px;
+}
+
+.inform{
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+/* .inform h4{
+    margin-left: 12px;
+} */
+
+div span{
+    margin-left: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.info div h4{
+    color: lightgray;
+    font-size: 12px;
+    margin-left: 48px;
+}
+
+.promo2{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background-color: white;
+}
+
+.slider1{
+    position: relative;
+    width: 100%;
+    height: 350px;
+    background-color: red;
+}
+
+.slider1 slider img{
+    filter: blur(5px);
+}
+
+.text1 h6{
+    position: absolute;
+    top: 50%;
+    left: 11%;
+    bottom: 10%;
+    transform: translate(-50%, -50%);
+    color: orangered;
+    font-weight: bolder;
+    background: none;
+    /* line-height: 175px; */
+    margin-left: 550px;
+    /* background-color: red; */
+}
+
+.text1 h4{
+    position: absolute;
+    top: 50%;
+    left: 22%;
+    bottom: 1%;
+    transform: translate(-30%, -30%);
+    color: white;
+    font-weight: bolder;
+    font-size: 25px;
+    margin-left: 350px;
+    background: none;
+}
+
+.text1 h4 div{
+    background: none;
+}
+
+.videoslider video{
+    position: absolute;
+    /* top: 60%; */
+    bottom: -10%;
+    /* left: 5%;
+    right: 5%; */
+    width: 60%;
+    height: 350px;
+    margin-left: 280px;
+    margin-bottom: 220px;
+    border-radius: 10px;
+}
+
+.textboxes{
+    /* position: relative; */
+    width: 80%;
+    height: 100px;
+    /* background-color: blue; */
+    margin-top: 250px;
+    margin-left: 120px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.textboxes div{
+    margin-top: 9px;
+    width: 15%;
+    /* background-color: aqua; */
+    border-radius: 10px;
+    height: 60px;
+    /* display: flex; */
+    /* justify-content: space-evenly; */
+}
+
+.textboxes .box{
+    position: relative;
+    margin-left: 80px;
+    background-color: aqua;
+    display: flex;
+}
+
+.textboxes div h4{
+    font-size: 30px;
+    background: none;
+    color: orangered;
+    line-height: 60px;
+    margin-left: 10px;
+}
+
+.internaltext{
+    background: none;
+    font-size: 15px;
+    font-weight: bolder;
+    margin-left: 10px;
+
+}
+
+.internaltext div{
+    height: 10px;
+    margin-left: 10px;
+    background: none;
+    margin-top: 3px;
+    white-space: nowrap;
+    padding-bottom: 5px;
+}
+
+.textboxes .circle{
+    position: relative;
+    right: 65px;
+    bottom: 20px;
+    border-radius: 60px;
+    background-color: orangered;
+    height: 40px;
+    width: 40px;
+    /* display: flex; */
+    /* justify-content: space-between; */
+    /* margin-right: 10px; */
+}
+
+/* .internaltext div span{
+    background: none;
+    font-size: 10px;
+} */
+
+#one{   
+    font-size: 14px;
+}
+
+.promo3{
+    width: 100%;
+    height: 600px;
+    background-color: aqua;
+}
+
+.promo3 .heading{
+    display: flex;
+    background-color: aqua;   
+}
+
+.promo3 .texts{
+    margin-left: 30px;
+}
+
+.promo3 .heading .textbox{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 400px;
+    margin-right: 50px;
+    margin-top: 100px;
+    background: none;
+}
+
+.texts, .textbox{
+    background: none;
+}
+
+.promo3 .heading .texts h6{
+    /* width: 100%; */
+    margin-left: 20px;
+    margin-top: 50px;
+    background: none;
+    color: gray;
+}
+
+.promo3 .heading .texts h1{
+    margin-left: 15px;
+    background: none;
+    font-size: 23px;
+    margin-top: 10px;
+}
+
+.promo3 .heading .textbox div{
+    background: none;
+    margin-left: 100px;
+    width: 110px;
+    height: 40px;
+    border-radius: 5px;
+    line-height: 35px;
+    text-align: center;
+    white-space: nowrap;
+    background-color: black;
+    color: white;
+}
+
+#colorbox{
+    background-color: orangered;
+}
+
+.promo3 .main{
+    background: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.info_box{
+    width: 17%;
+    height: 300px;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px;
+    margin-top: 70px;
+    margin-left: 15px;
+    align-content: space-between;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.first, .second, .third, .fourth, .fifth{
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#first, #second, #third, #fourth, #fifth{
+    margin-right: 15px;
+    margin-top: 20px;
+    font-weight: bolder;
+    font-size: 15px;
+}
+
+.info_box h4{
+    font-size: 15px;
+    color: lightgray;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.promo3 .main .img{
+    width: 40%;
+    height: 320px;
+    margin-left: 45px;
+    margin-top: 70px;
+    margin-right: 20px;
+}
+
+.promo3 .main .extra_info{
+    width: 20%;
+    height: 320px;
+    background-color: aqua;
+    margin-top: 70px;
+    margin-left: 70px;
+    margin-right: 20px;
+}
+
+.promo3 .main .extra_info h3, p, button{
+    background: none;
+    background-color: aqua;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.promo3 .main .extra_info p{
+    font-size: 15px;
+}
+
+.promo3 .main .extra_info button{
+    height: 30px;
+    width: 100px;
+}
+
+.promo3 .extra_info #visit_button {
+    background: linear-gradient(to right, #ff6600, #000);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    position: relative;
+    width: 200px;
+    height: 30px;
+}
+
+.promo3 .extra_info #visit_button::before {
+    content: "\f073";
+    font-family: FontAwesome;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 20px;
+}
+
+.catalog{
+    width: 100%;
+    height: 800px;
+    /* background-color: lightskyblue; */
+}
+
+/* .catalog .content h3, h1, .cards, .card, .content{
+    background-color: lightskyblue;
+} */
+
+.catalog h3{
+    text-align: center;
+    color: lightgray;
+    margin-top: 50px;
+    font-size: 15px;
+}
+
+.catalog .content h1{
+    text-align: center;
+    margin-right: 500px;
+    margin-left: 500px;
+    margin-top: 10px;
+    font-size: 40px;
+}
+
+.catalog .cards{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.catalog .cards .card{
+    width: 20%;
+    height: 500px;
+    margin-left: 50px;
+    margin-top: 20px;
+    background-color: aqua;
+}
+
+.catalog .cards .card img{
+    width: 80%;
+    height: 200px;
+    border-radius: 10px;
+    margin-left: 30px;
+    margin-top: 30px;
+    background-color: aliceblue;
+}
+
+.catalog .cards .card .pricing{
+    display: flex;
+    justify-content: space-between;
+    background-color: aqua;
+}
+
+#boxtext, #price, #address{
+    margin-top: 20px;
+    background-color: aqua;
+}
+
+#boxtext{
+    background-color: lightgray;
+    border-radius: 5px;
+    width: 100px;
+    height: 30px;
+    text-align: center;
+    line-height: 25px;
+    margin-left: 30px;
+}
+
+#price{
+    color: orangered;
+    font-weight: bolder;
+    margin-right: 30px;
+}
+
+#address{
+    font-weight: bolder;
+    text-align: center;
+}
+
+.catalog .card .details div{
+    background-color: aqua;
+    margin-left: -1px;
+}
+
+.catalog .card .details{
+    background-color: aqua;
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column wrap; */
+    /* margin-left: 0px; */
+    /* gap: 15px; */
+    /* margin-right: 15px; */
+}
+
+.catalog .card .details div span{
+    background-color: aqua;
+    display: flex;
+    font-size: 12px;
+    /* margin-top: 10px; */
+}
+
+.catalog .card .details .margin{
+    margin-top: 15px;
+    margin-bottom: 0px;
+}
+.catalog .card .details .lessmargin{
+    margin-top: 5px;
+    /* margin-left: 10px; */
+}
+
+#margin{
+    margin-right: 35px;
+    margin-top: 15px;
+}
+
+/* .spacing{
+    margin-top: -20px;
+    margin-left: -50px;
+    margin-right: 10px;
+    display: flex;
+} */
+
+.catalog .card .details div span sup{
+    background-color: aqua;
+}
+
+.catalog .card .details div span h6{
+    background-color: aqua;
+    font-size: 12px;
+    color: gray;
+}
+
+.catalog .card .visitbutton{
+    background: none;
+    margin: 30px;
+}
+
+#meeting {
+    background: linear-gradient(to right, #ff6600, #000);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    position: relative;
+    width: 200px;
+    height: 30px;
+}
+
+#meeting::before {
+    content: "\f073";
+    font-family: FontAwesome;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 20px;
+}
+
+.location_contact{
+    position: relative;
+    width: 100%;
+    height: 900px;
+    /* background-color: yellowgreen; */
+}
+
+.location_contact .writing{
+    background: none;
+}
+
+.location_contact .writing h6{
+    position: absolute;
+    background: none;
+    top: 37%;
+    left: 50%;
+    bottom: 10%;
+    transform: translate(-50%, -50%);
+    color: orangered;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.location_contact .writing h4{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    bottom: 10%;
+    transform: translate(-50%, -50%);
+    /* margin-left: 550px; */
+    margin-right: 350px;
+    text-align: center;
+    background: none;
+    color: white;
+    font-weight: bolder;
+    font-size: 40px;
+}
+
+.location_contact .img slider img{
+    width: 100%;
+    height: 500px;
+    filter: blur(5px);
+}
+
+.location_contact .location{
+    position: absolute;
+    top: 35%;
+    left: 11%;
+    /* bottom: 10%; */
+    /* transform: translate(-50%, -50%); */
+    background-color: red;
+    width: 40%;
+    height: 350px;
+    border-radius: 10px;
+}
+
+.location_contact .form{
+    position: absolute;
+    top: 35%;
+    left: 60%;
+    /* bottom: 10%; */
+    /* transform: translate(-50%, -50%); */
+    width: 20%;
+    height: 500px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px 0px lightgray;
+    background-color: white;
+}
+
+.location_contact .form h5{
+    font-size: 15px;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.location_contact .form input{
+    height: 30px;
+    width: 250px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: aqua;
+    border: none;
+}
+
+.location_contact .form input::placeholder{
+    padding: 10px;
+}
+
+/* .location_contact .form .messagebox input{
+    height: 100px;
+} */
+
+#message{
+    height: 100px;
+    width: 250px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: aqua;
+    border: none;
+}
+
+#message::placeholder{
+    padding: 10px;
+    /* padding-left: 10px; */
+}
+
+.location_contact .form .messagebox input::placeholder{
+    padding-left: 10px;
+    /* padding-top: 5px; */
+}
+
+.location_contact .form .submit input{
+    background-color: black;
+    color: white;
+    width: 100px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-top: 35px;
+}
+
+.location_contact .contactboxes{
+    width: 35%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 230px;
+    margin-left: 170px;
+}
+
+.location_contact .contactboxes .parent{
+    height: 80px;
+    width: 45%;
+    box-shadow: 0px 0px 5px 0px lightgray;
+    border-radius: 5px;
+    display: flex;
+}
+
+#space{
+    margin-left: 50px;
+}
+
+.icons i{
+    color: orangered;
+    margin-left: 15px;
+    margin-top: 20px;
+    /* size: 70px; */
+}
+
+.child{
+    margin-left: 30px;
+    margin-top: 25px;
+}
+
+.child div{
+    font-weight: bolder;
+}
+
+.child #color{
+    color: lightgray;
+    font-weight: normal;
+    font-size: small;
+}
+
+footer{
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    color: white;
+}
+
+footer p{
+    background: none;
+    padding: 40px;
+    padding-left: 120px;
+}
